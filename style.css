@@ -23,7 +23,7 @@ a { color: inherit; }
 .intro-backdrop {
   position: absolute; inset: 0; background:
     linear-gradient(120deg, rgba(35,9,48,.88), rgba(65,24,76,.70)),
-    url("assets/local.jpg") center/cover;
+    url("assets/local.webp") center/cover;
   filter: saturate(.8);
 }
 .intro::before, .intro::after { content:""; position:absolute; inset:14px; border:1px solid rgba(232,196,119,.55); pointer-events:none; }
@@ -58,12 +58,12 @@ a { color: inherit; }
 .hero-photo {
   background:
     linear-gradient(90deg, rgba(34,10,44,.16), rgba(34,10,44,.82)),
-    url("assets/amanda.jpg") 25% 25%/cover no-repeat;
+    url("assets/amanda.webp") 25% 25%/cover no-repeat;
   filter:saturate(.88);
   transform:scale(1.04);
 }
 .hero-venue {
-  z-index:-1; opacity:.24; background:linear-gradient(0deg,var(--plum),transparent 45%),url("assets/local.jpg") center/cover;
+  z-index:-1; opacity:.24; background:linear-gradient(0deg,var(--plum),transparent 45%),url("assets/local.webp") center/cover;
   mix-blend-mode:screen;
 }
 .hero-shade { z-index:-1; background:linear-gradient(90deg,rgba(31,8,42,.12),rgba(35,9,47,.68) 50%,rgba(35,9,47,.85)),linear-gradient(0deg,var(--plum),transparent 35%); }
